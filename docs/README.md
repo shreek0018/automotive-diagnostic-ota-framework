@@ -4,9 +4,6 @@ A single ESP32-S3 running FreeRTOS that behaves like a real automotive/industria
 
 Built with **ESP-IDF v5.5.4** (not Arduino), pure C, on a single **ESP32-S3** dev board.
 
-## Why this project exists
-
-Most beginner ESP32 projects are "sensor → WiFi → cloud dashboard" demos. This one deliberately avoids sensors, WiFi, and cloud services, and instead focuses on what firmware teams actually own in production: multi-tasking system design, low-level peripheral drivers written directly against ESP-IDF, a safety-critical OTA update mechanism with rollback, protocol design (UART framing + UDS-over-CAN), and system observability.
 
 ## The four pillars
 
