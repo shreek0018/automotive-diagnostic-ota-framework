@@ -1,0 +1,24 @@
+# ESP-IDF build output
+build/
+managed_components/
+
+# ESP-IDF configuration
+sdkconfig
+sdkconfig.old
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+
+# VS Code
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
